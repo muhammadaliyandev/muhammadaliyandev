@@ -18,6 +18,10 @@ Full-Stack Developer from Bahawalnagar, Pakistan. I build real, live products �
   Stack: React, Node.js, PostgreSQL + pgvector, Redis/BullMQ
 - **OrderWapp / Cafe Doozy** — WhatsApp ordering CRM for restaurants
   Stack: React, Node.js, Express, PostgreSQL, n8n
+  - **few-solar** — Full-stack solar company site: React frontend with a savings calculator and quote form, plus a Hono + PostgreSQL leads API with an admin panel
+  → https://few-solar-six.vercel.app
+  Stack: React, Vite, Tailwind CSS, Hono, PostgreSQL
+
 
 ## 🛠️ Tech Stack
 
