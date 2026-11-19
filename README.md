@@ -47,6 +47,8 @@ Full-Stack Developer from Bahawalnagar, Pakistan. I build real, live products �
 
 - **D'zine Portal** — Client portal for a brand studio: questionnaire, logo/palette reviews and stage-wise deliverables
   → https://github.com/muhammadaliyandev/d-zine-portal
+  - **Sunny Mobile Center POS** — Mobile-first POS PWA (billing, barcode/IMEI, udhaar ledger, reports) running live for a real shop; SaaS Phase 1 live — multi-shop with a Super Admin panel
+
 
 ## 🎓 Background
 
