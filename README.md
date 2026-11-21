@@ -16,7 +16,7 @@ Full-Stack Developer from Bahawalnagar, Pakistan. I build real, live products �
   Stack: React, Tailwind CSS, Node.js, Express, MongoDB
 - **ChatSite AI** — Multi-tenant AI chatbot SaaS: paste a URL, it crawls & indexes the site and answers only from that content (RAG)
   Stack: React, Node.js, PostgreSQL + pgvector, Redis/BullMQ
-- **OrderWapp / Cafe Doozy** — WhatsApp ordering CRM for restaurants
+-- **OrderWapp** — Multi-restaurant WhatsApp ordering SaaS (per-restaurant WhatsApp bot, branding, Super Admin reporting, Easypaisa QR payments)
   Stack: React, Node.js, Express, PostgreSQL, n8n
   - **few-solar** — Full-stack solar company site: React frontend with a savings calculator and quote form, plus a Hono + PostgreSQL leads API with an admin panel
   → https://few-solar-six.vercel.app
