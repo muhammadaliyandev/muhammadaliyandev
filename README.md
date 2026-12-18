@@ -51,6 +51,7 @@ Full-Stack Developer from Bahawalnagar, Pakistan. I build real, live products �
   - **Sunny Mobile Center POS** — Mobile-first POS PWA (billing, barcode/IMEI, udhaar ledger, reports) running live for a real shop; SaaS Phase 1 live — multi-shop with a Super Admin panel
   -  🌱 Currently learning: Claude Code, MCP and AI agent skills (Claude Academy FDE path).
   -  - 16 Dec 2026: Store demo concept ready — Try the Look runway, draggable hanger rail, fly-into-bag add animation.
+     - - 💼 Open to full-stack developer roles — React, Node.js, PostgreSQL, WhatsApp automation.
 
 
 
