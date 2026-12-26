@@ -22,6 +22,7 @@ Full-Stack Developer from Bahawalnagar, Pakistan. I build real, live products �
   → https://few-solar-six.vercel.app
   Stack: React, Vite, Tailwind CSS, Hono, PostgreSQL
 **AI Traffic Monitoring (FYP)** — YOLO vehicle detection, tracking, speed estimation and e-challan generation; Streamlit dashboard tested end-to-end.
+- **Flaire** — AI-powered boutique store with Flaire Stylist, Virtual Try-On, Custom Design Studio & Visual Search (React, FastAPI, PostgreSQL, Cloudflare Workers AI)
 
 
 ## 🛠️ Tech Stack
