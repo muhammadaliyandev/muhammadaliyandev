@@ -21,8 +21,8 @@ Full-Stack Developer from Bahawalnagar, Pakistan. I build real, live products �
   - **few-solar** — Full-stack solar company site: React frontend with a savings calculator and quote form, plus a Hono + PostgreSQL leads API with an admin panel
   → https://few-solar-six.vercel.app
   Stack: React, Vite, Tailwind CSS, Hono, PostgreSQL
-**AI Traffic Monitoring (FYP)** — YOLO vehicle detection, tracking, speed estimation and e-challan generation; Streamlit dashboard tested end-to-end.
-- **Flaire** — AI-powered boutique store with Flaire Stylist, Virtual Try-On, Custom Design Studio & Visual Search , and ai listing products seo , also create mockups picture with model (React, FastAPI, PostgreSQL, Cloudflare Workers AI)
+- **Final Year Project — Job Hunter:** AI desktop tool that scans 19 job sites + 190 company career pages, matches ~1,100 remote jobs to my CV, and drafts tailored CVs, cover letters and Gmail applications (Python, Gemini API)
+-  **Flaire** — AI-powered boutique store with Flaire Stylist, Virtual Try-On, Custom Design Studio & Visual Search , and ai listing products seo , also create mockups picture with model (React, FastAPI, PostgreSQL, Cloudflare Workers AI)
 
 
 ## 🛠️ Tech Stack
